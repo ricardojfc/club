@@ -94,7 +94,7 @@ IAS: 70 Kts
 - Landing light OFF
 
 ## 3. Fuel related procedures
-The plane must be refilled at the end of the flight in LEMT. "Full" level is the beginning of the fuel dipstick black label.
+The plane must be refueled at the end of the flight in LEMT. "Full" level is the beginning of the fuel dipstick black label.
 
 ### Refueling in LEMT
 - Go to the refueling area

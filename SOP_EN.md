@@ -104,7 +104,7 @@ The plane must be refueled at the end of the flight in LEMT. "Full" level is the
 - 
 - 
 - Connect the ground cable to the plane exhaust
-- Pull the refueling hose until you reach the forest wing tank
+- Pull the refueling hose until you reach the farthest wing tank
 - Press the fuel pump start button
 - Refuel both wing tanks until the fuel dipstick black label
 - Make sure both wing fuel caps are properly secured and closed

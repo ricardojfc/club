@@ -93,7 +93,23 @@ IAS: 70 Kts
 - Fuel pump OFF and check fuel pressure
 - Landing light OFF
 
-## 3. Fuel procedures
+## 3. Fuel related procedures
+The plane must be refilled at the end of the flight in LEMT. "Full" level is the beginning of the fuel dipstick black label.
+
+### Refueling in LEMT
+- Go to the refueling area
+- Park the plane parallel to the fuel pump
+- Go to the stand
+- 
+- 
+- 
+- Connect the ground cable to the plane exhaust
+- Pull the refueling hose until you reach the forest wing tank
+- Press the fuel pump start button
+- Refuel both wing tanks until the fuel dipstick black label
+- Make sure both wing fuel caps are properly secured and closed
+- Retract the fuel hose by pressing the appropriate button.
+- Disconnect and retract the ground cable
 
 ## 4. Engine management
 ### Holding point or long waits

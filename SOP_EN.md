@@ -3,17 +3,17 @@
 
 ### Normal briefing (memory items)
 - Line-up
-- Heals on the floor
+- Heels on the floor
 - Full throttle easy
 - Manifold Pressure check increasing
-- Check airspeed alive
-- 40 Kts check engine instruments on green
+- Check airspeed indicator alive
+- At 40 Kts, check engine instruments in the green
 - 65 Kts Rotate (Vr)
 - Pitch for 70 Kts (Vx)
-- Tap the breaks
+- Tap the brakes
 - With positive rate, gear up
-- Reduce Throttle to 25''
-- Set propeller to 2500 RPM's
+- Reduce throttle to 25''
+- Set propeller to 2500 RPM
 - Pitch to 87 Kts (Vy)
 - Retract flaps
 - Adjust trim to climb attitude
@@ -22,15 +22,15 @@
 
 ### Emergency briefing
 #### Engine failure during takeoff run (memory items)
-- Manifold pressure all way back
+- Manifold pressure all the way back
 - Apply brakes
 - Vacate the runway
 - Communicate
 
 #### Engine failure after becoming airborne (memory items)
 - Pitch for 70 Kts
-- Field max 45º (into the wind)
-- Mixture control ful aft
+- Scan 45° left and right for a suitable landing field (into the wind)
+- Mixture control full aft
 - Fuel selector closed
 - Ignition switch off
 - Master off
@@ -38,9 +38,9 @@
 #### Engine failure in flight after takeoff (memory items)
 - Pitch for 91 Kts
 - Apply full throttle
-- Field max 45º (into the wind, never try return to the field)
+- Scan 45° left and right for a suitable landing field (into the wind, never try return to the field)
 - Once landing assured
-    - Flaps: extend as necessary within the glidepath to the landing field
+    - Flaps: extend as necessary within the glide path to the landing field
     - Speed 65 Kts with full flaps
     - Master switch off
     - Unlock cabin door
@@ -83,10 +83,10 @@ IAS: 70 Kts
 - Manifold Pressure check increasing
 - 65 Kts Rotate (Vr)
 - Pitch for 70 Kts (Vx)
-- Tap the breaks
+- Tap the brakes
 - With positive rate, gear up
-- Reduce Throttle to 25''
-- Set propeller to 2500 RPM's
+- Reduce throttle to 25''
+- Set propeller to 2500 RPM
 - Pitch to 87 Kts (Vy)
 - Retract flaps
 - Adjust trim to climb attitude
@@ -104,7 +104,7 @@ The plane must be refueled at the end of the flight in LEMT. "Full" level is the
 - 
 - 
 - Connect the ground cable to the plane exhaust
-- Pull the refueling hose until you reach the farthest wing tank
+- Pull the refueling hose out to reach the farthest wing tank
 - Press the fuel pump start button
 - Refuel both wing tanks until the fuel dipstick black label
 - Make sure both wing fuel caps are properly secured and closed
@@ -113,4 +113,4 @@ The plane must be refueled at the end of the flight in LEMT. "Full" level is the
 
 ## 4. Engine management
 ### Holding point or long waits
-Run the engine at 1400 - 1500 RPM's to ensure proper cooling and to minimize spark plug fouling.
+Run the engine at 1400 - 1500 RPM to ensure proper cooling and to minimize spark plug fouling.

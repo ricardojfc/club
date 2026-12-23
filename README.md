@@ -1,2 +1,1 @@
-# club
 Documentos del club

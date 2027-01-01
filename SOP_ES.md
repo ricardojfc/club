@@ -2,59 +2,59 @@
 ## 1. Briefings
 
 ### 1.1 Briefing normal (elementos de memoria)
-- Línea de despegue.
+- Alinear en pista.
 - Talones al suelo.
-- Acelerador a fondo, suavemente.
-- Presión de múltiple: comprobar que aumenta.
-- Comprobar que el velocímetro responde.
+- Gases al fondo, suavemente.
+- Presión de admisión (MP): comprobar que aumenta.
+- Comprobar anemómetro vivo.
 - A 40 kt, comprobar que los instrumentos de motor están en el arco verde.
 - Rotar a 65 kt (Vr).
-- Inclinación para 70 kt (Vx).
-- Frenar con un toque.
-- Con ascenso positivo, replegar el tren.
-- Reducir el acelerador a 25''.
-- Poner el control de hélice a 2500 RPM.
-- Inclinación para 90 kt (Vy).
-- Replegar los alerones.
-- Ajustar el compensador a la actitud de climb.
+- Morro para 70 kt (Vx).
+- Aplicar frenos.
+- Con ascenso positivo, recoger el tren.
+- Reducir gases (MP) a 25''.
+- Hélice a 2500 RPM.
+- Morro para 90 kt (Vy).
+- Recoger los flaps.
+- Ajustar el compensador a la actitud de ascenso.
 - Bomba de combustible a OFF y comprobar la presión de combustible.
-- Apagar el faro de aterrizaje.
+- Apagar la luz de aterrizaje.
 
 ### 1.2 Briefing de emergencia
-#### 1.2.1 Avería de motor durante la carrera de despegue (elementos de memoria)
-- Acelerador (presión de múltiple) todo atrás.
+#### 1.2.1 Fallo de motor durante la carrera de despegue (De memoria)
+- Gases (MP) todo atrás.
 - Aplicar los frenos.
-- Pisar la pista.
-- Comunicarse.
+- Abandonar la pista.
+- Comunicar.
 
-#### 1.2.2 Avería de motor tras el despegue, ya en el aire (elementos de memoria)
-- Inclinación para 70 kt.
+#### 1.2.2 Fallo de motor tras el despegue, ya en el aire (De memoria)
+- Morro para 70 kt.
 - Escanear 45° a izquierda y derecha en busca de un campo de aterrizaje adecuado (con viento frontal).
 - Control de mezcla todo atrás.
 - Selector de combustible cerrado.
 - Interruptor de encendido OFF.
-- Interruptor principal (master) OFF.
+- Master OFF.
 
-#### 1.2.3 Avería de motor en vuelo después del despegue (elementos de memoria)
-- Inclinación para 91 kt.
-- Acelerador a fondo.
+#### 1.2.3 Fallo de motor en vuelo después del despegue (De memoria)
+- Morro para 91 kt.
+- Gases a fondo.
 - Escanear 45° a izquierda y derecha en busca de un campo de aterrizaje adecuado (con viento frontal, no intentar regresar al campo).
 - Una vez asegurado el aterrizaje:
-    - Alerones: extender lo necesario en la trayectoria de descenso hasta el campo.
-    - Reducir a 65 kt con alerones completos.
-    - Interruptor principal (master) OFF.
+    - Flaps: extender lo necesario en la trayectoria de descenso hasta el campo.
+    - Reducir a 65 kt con full flaps.
+    - Master OFF.
     - Desbloquear la puerta de la cabina.
-    - Toma con una actitud ligeramente nariz arriba.
+    - Toma con una actitud de morro ligeramente arriba.
     - Mantener el tren replegado para la toma.
 
-## 2. Trabajos en el circuito (tráfico)
+## 2. Circuitos de tráfico
 ### 2.1 Antes de entrar en el circuito
 **A 6 NM de entrar en el circuito:**
 - Altitud de tráfico.
 - MP: 14–15''.
 - RPM: 2300.
 - IAS: 100 kt.
-- Alerones: 10 (primer nivel).
+- Flaps: 10 (primer nivel).
 - Tren: abajo.
 
 ### 2.2 Viento en cola
@@ -63,11 +63,11 @@
 ### 2.3 Base
 - MP: 10–11''.
 - IAS: 80 kt.
-- Alerones: 20 (segundo nivel).
+- Flaps: 20 (segundo nivel).
 
 ### 2.4 Final
-- RPM: altos.
-- Alerones: completos.
+- RPM: altas.
+- Flaps: completos.
 - IAS: 70 kt.
 
 **G**as **U**ndercarriage **M**ixture **P**ropeller **S**eatbelts and Switches (G.U.M.P.S)
@@ -79,18 +79,18 @@
 - **S – Seatbelts & Switches**: Confirmar cinturones de seguridad y arnés de hombros abrochados, y revisar los interruptores necesarios (faro de aterrizaje encendido, calor de pitot/carburador según convenga).
 
 ### 2.5 Viento en cara
-- Presión de múltiple: comprobar que aumenta.
+- Presión de admisión (MP): comprobar que aumenta.
 - Rotar a 65 kt (Vr).
-- Inclinación para 70 kt (Vx).
+- Morro para 70 kt (Vx).
 - Frenar con un toque.
 - Con ascenso positivo, replegar el tren.
-- Reducir el acelerador a 25''.
+- Reducir presión de admisión (MP) a 25''.
 - Poner el control de hélice a 2500 RPM.
-- Inclinación para 90 kt (Vy).
-- Replegar los alerones.
-- Ajustar el compensador a la actitud de climb.
+- Morro para 90 kt (Vy).
+- Retraer flaps.
+- Ajustar el compensador a la actitud de ascenso.
 - Bomba de combustible a OFF y comprobar la presión de combustible.
-- Apagar el faro de aterrizaje.
+- Apagar la luz de aterrizaje.
 
 ## 3. Procedimientos de combustible
 La aeronave debe repostarse al final de cada vuelo en LEMT. El nivel "full" corresponde al inicio de la banda negra de la varilla de combustible.
@@ -98,11 +98,11 @@ La aeronave debe repostarse al final de cada vuelo en LEMT. El nivel "full" corr
 ### 3.1 Repostaje en LEMT
 - Acudir a la zona de repostaje.
 - Estacionar la aeronave en paralelo a la bomba de combustible. No cruzar la línea amarilla.
-- Acudir al stand con la tarjeta de combustible.
-- Tocar la pantalla, elegir el idioma y pasar la tarjeta en el lector.
+- Acudir al caseta con la tarjeta de combustible.
+- Tocar la pantalla, elegir el idioma y pasar la tarjeta por el lector.
 - Seguir los pasos de la pantalla, indicando matrícula, nombre y apellidos.
 - Si el vuelo es local, tocar la pestaña correspondiente.
-- Elegir AVGAS e introducir la cantidad de combustible en litros. Introducir siempre una cantidad ligeramente superior a la necesaria.
+- Elegir AVGAS e introducir la cantidad de combustible en litros. Introducir siempre una cantidad **ligeramente superior a la necesaria**.
 - Dejar el stand y conectar el cable de puesta a tierra al escape de la aeronave.
 - Extender la manguera de repostaje hasta alcanzar el tanque más alejado.
 - Pulsar el botón de encendido de la bomba de combustible.
@@ -115,4 +115,4 @@ La aeronave debe repostarse al final de cada vuelo en LEMT. El nivel "full" corr
 
 ## 4. Gestión del motor
 ### 4.1 Punto de espera o esperas largas
-Trabajar el motor a 1400–1500 RPM para asegurar la correcta refrigeración y minimizar el chapado de las bujías.
+Motor a 1400–1500 RPM para asegurar la correcta refrigeración y minimizar la posibilidad de que las bujías se ensucien.

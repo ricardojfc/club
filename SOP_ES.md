@@ -11,11 +11,11 @@
 - Rotar a 65 kt (Vr).
 - Morro para 70 kt (Vx).
 - Aplicar frenos.
-- Con ascenso positivo, recoger el tren.
-- Reducir gases (MP) a 25''.
+- Con ascenso positivo, replegar el tren.
+- Reducir la presión de admisión (MP) a 25''.
 - Hélice a 2500 RPM.
 - Morro para 90 kt (Vy).
-- Recoger los flaps.
+- Retraer los flaps.
 - Ajustar el compensador a la actitud de ascenso.
 - Bomba de combustible a OFF y comprobar la presión de combustible.
 - Apagar la luz de aterrizaje.
@@ -82,10 +82,10 @@
 - Presión de admisión (MP): comprobar que aumenta.
 - Rotar a 65 kt (Vr).
 - Morro para 70 kt (Vx).
-- Frenar con un toque.
+- Aplicar frenos.
 - Con ascenso positivo, replegar el tren.
 - Reducir presión de admisión (MP) a 25''.
-- Poner el control de hélice a 2500 RPM.
+- Hélice a 2500 RPM.
 - Morro para 90 kt (Vy).
 - Retraer flaps.
 - Ajustar el compensador a la actitud de ascenso.
@@ -98,19 +98,19 @@ La aeronave debe repostarse al final de cada vuelo en LEMT. El nivel "full" corr
 ### 3.1 Repostaje en LEMT
 - Acudir a la zona de repostaje.
 - Estacionar la aeronave en paralelo a la bomba de combustible. No cruzar la línea amarilla.
-- Acudir al caseta con la tarjeta de combustible.
+- Acudir a la caseta con la tarjeta de combustible.
 - Tocar la pantalla, elegir el idioma y pasar la tarjeta por el lector.
 - Seguir los pasos de la pantalla, indicando matrícula, nombre y apellidos.
 - Si el vuelo es local, tocar la pestaña correspondiente.
 - Elegir AVGAS e introducir la cantidad de combustible en litros. Introducir siempre una cantidad **ligeramente superior a la necesaria**.
-- Dejar el stand y conectar el cable de puesta a tierra al escape de la aeronave.
+- Dejar la caseta y conectar el cable de puesta a tierra al escape de la aeronave.
 - Extender la manguera de repostaje hasta alcanzar el tanque más alejado.
 - Pulsar el botón de encendido de la bomba de combustible.
 - Repostar ambos tanques de ala hasta la banda negra de la varilla de combustible.
 - Comprobar que ambas tapas de combustible quedan bien cerradas y sujetas.
 - Recoger la manguera pulsando el botón correspondiente.
 - Desconectar y recoger el cable de puesta a tierra.
-- Terminado el repostaje, volver al stand y firmar la operación en la pantalla.
+- Terminado el repostaje, volver a la caseta y firmar la operación en la pantalla.
 - Esperar el recibo. Hará falta para pagar después en la oficina del aeródromo.
 
 ## 4. Gestión del motor
